@@ -9,7 +9,7 @@
 ![Awesome Cloud Platform (PaaS) Banner](assets/banner.svg)
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Platform-PAAS?style=social)](https://github.com/ishandutta2007/Awesome-Cloud-Platform-PAAS/stargazers)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Platform-PAAS?style=social)](https://github.com/ishandutta2007/Awesome-Cloud-Platform-PAAS/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Platform-PAAS?style=social)](https://github.com/ishandutta2007/Awesome-Cloud-Platform-PAAS/network/members)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -193,4 +193,4 @@ Contributions are welcome! Feel free to open a Pull Request or Issue to suggest 
 
 ## ⚖️ Disclaimer
 
-Pricing, free-tier limits, valuations, and GitHub star counts are compiled from public sources and may change over time. Always verify current terms directly with each provider.
+Pricing, free-tier limits, valuations, and GitHub Stars_Counts are compiled from public sources and may change over time. Always verify current terms directly with each provider.
