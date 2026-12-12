@@ -6,21 +6,14 @@
 
 <div align="center">
 
+![Awesome Cloud Platform (PaaS) Banner](assets/banner.svg)
 
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub Forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Platform-PAAS?style=social)](https://github.com/ishandutta2007/Awesome-Cloud-Platform-PAAS/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Platform-PAAS?style=social)](https://github.com/ishandutta2007/Awesome-Cloud-Platform-PAAS/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -171,3 +164,33 @@ Below is a detailed comparison of commercial Cloud Platform-as-a-Service (PaaS) 
 | **[Nixpacks](https://github.com/railwayapp/nixpacks)** [![GitHub Repo stars](https://img.shields.io/github/stars/railwayapp/nixpacks?style=social&color=white)](https://github.com/railwayapp/nixpacks/stargazers) | Zero-Config App-to-OCI Builder | Automatically detects languages/frameworks and builds reproducible OCI container images using Nix, powering Railway and Coolify. |
 | **[Cloud Native Buildpacks (`pack`)](https://github.com/buildpacks/pack)** [![GitHub Repo stars](https://img.shields.io/github/stars/buildpacks/pack?style=social&color=white)](https://github.com/buildpacks/pack/stargazers) | CNCF Buildpack CLI & Standard | Transforms application source code into production-ready OCI images without Dockerfiles, used by Heroku and Google Cloud. |
 | **[OKD](https://github.com/openshift/okd)** [![GitHub Repo stars](https://img.shields.io/github/stars/openshift/okd?style=social&color=white)](https://github.com/openshift/okd/stargazers) | Community Distribution of OpenShift | Full-featured enterprise Kubernetes PaaS with integrated CI/CD, developer console, and automated cluster operations. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Platform-PAAS&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Platform-PAAS&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Cloud Platform (PaaS)**! 🙌
+
+If you found this curated directory of **Cloud PaaS**, **self-hosted Heroku/Vercel alternatives**, and **serverless runtimes** helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize your own stack
+- 📢 **Share** it with your team and developer community
+- ☕ **Buy me a coffee / Sponsor** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Feel free to open a Pull Request or Issue to suggest new SaaS PaaS providers, open-source self-hosted platforms, or updated pricing and benchmarks.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free-tier limits, valuations, and GitHub star counts are compiled from public sources and may change over time. Always verify current terms directly with each provider.
